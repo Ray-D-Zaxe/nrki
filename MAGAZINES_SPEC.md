@@ -149,7 +149,8 @@ NRKI AG/
 │       └── broadsheet-site-index.js                        # Instant keyword search & section filter controller for `pages/site-index.html`
 ├── pages/
 │   ├── magazines-index.html                                # Barebones Magazines index linking to Issue 01
-│   └── site-index.html                                     # Master on-site A-Z directory & searchable index (pages, resumes, Issue 01 specimens)
+│   ├── site-index.html                                     # Master on-site A-Z directory & searchable index (pages, resumes, Issue 01 specimens)
+│   └── resumes/                                            # Printable Web/PDF resumes (`general.html`, `resume.html`, `pgt-computer-science.html`)
 └── magazines/
     └── issue-01-newspaper-web-design/
         ├── nrki-broadsheet-library.css                     # Standalone reusable 4-theme × 2-mode CSS library (@layer)

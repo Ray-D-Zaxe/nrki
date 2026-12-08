@@ -13,7 +13,7 @@
 - **Standalone 4-Theme × 2-Mode Broadsheet CSS Library:** [`assets/styles/nrki-broadsheet-library.css`](https://github.com/Ray-D-Zaxe/nrki/blob/main/assets/styles/nrki-broadsheet-library.css) (identical to Issue 01's [`nrki-broadsheet-library.css`](https://github.com/Ray-D-Zaxe/nrki/blob/main/magazines/issue-01-newspaper-web-design/nrki-broadsheet-library.css), v2.3.0) is an extensible, **zero-`!important`** stylesheet built on 6 native CSS Cascade Layers (`@layer`), zero-specificity `:where([data-theme="..."])` base rules, and orthogonal `[data-theme]` (**Classic**, **Ancient**, **Minimalistic**, **UwU**) × `[data-mode]` (**Light Paper** / **Dark Night**) axes—producing 8 editions selectable globally via the masthead dropdown/toggle or mobile/tablet bottom bar drawer.
 - **Interactive Design Magazine (Issue 01):** Self-contained 5-page newspaper specimen book (**Front Page**, **6 Layouts**, **13 Simple Elements**, **13 Complex Components** including Notifications & Floating Toasts, and **Colophon**) with desktop Broadsheet Spread vs. mobile Pocket Newspaper UX, per-specimen dual Theme × Mode switching, `HTML` / `CSS` / conditional `JS` code tabs, and one-click active-tab copying.
 - **Flat-File `.txt` + `index.json` Publishing:** Projects, Works, and Media entries are authored as plain `.txt` files paired with a JSON index—parsed client-side (`content-loader.js`) into formatted headings, quotes, lists, inline code, links, and media figures.
-- **Web & Print-Ready Resumes:** Dedicated General CV (`Raj_CV_General`) and Front-End Engineering (`Raj_CV_Frontend`) web resumes styled with cross-browser `@page` + `@media print` rules alongside direct static PDF downloads.
+- **Web & Print-Ready Resumes:** Dedicated General CV (`Raj_CV_General`), Front-End Engineering (`Raj_CV_Frontend`), and PGT Computer Science Teacher (`Raj_CV_PGT_Computer_Science`) web resumes styled with cross-browser `@page` + `@media print` rules alongside direct static PDF downloads.
 - **Zero-Flicker Theming & Live Dateline:** A synchronous pre-paint `<head>` script prevents white flashes between page loads across all 8 Theme × Mode combinations, paired with a 5-minute live newspaper clock and edition badge in the masthead.
 
 ---
@@ -46,7 +46,8 @@ NRKI/
 │   ├── about.html                                  # Bio & resume directory
 │   └── resumes/
 │       ├── general.html                            # General Software Engineering CV
-│       └── resume.html                             # Front-End Engineering Resume
+│       ├── resume.html                             # Front-End Engineering Resume
+│       └── pgt-computer-science.html               # PGT Computer Science Teacher Resume
 ├── magazines/
 │   └── issue-01-newspaper-web-design/
 │       ├── nrki-broadsheet-library.css             # Standalone 4-theme × 2-mode CSS library (@layer, zero !important)
@@ -58,7 +59,7 @@ NRKI/
 ├── assets/
 │   ├── styles/nrki-broadsheet-library.css          # Core site stylesheet (v2.3.0; mirrors Issue 01 library)
 │   ├── scripts/                                    # Masthead clock, 2-axis theme/mode controls, mobile bottom bar & React <Shelf />
-│   └── resumes/                                    # Static PDFs (Raj_CV_General.pdf, Raj_CV_Frontend.pdf)
+│   └── resumes/                                    # Static PDFs (Raj_CV_General.pdf, Raj_CV_Frontend.pdf, Raj_CV_PGT_Computer_Science.pdf)
 └── Docs: GEMINI.md · MAGAZINES_SPEC.md · SITE_GUIDE.md · CLOUDFLARE_HOSTING_GUIDE.md
 ```
 
@@ -68,7 +69,7 @@ NRKI/
 
 NRKI is hosted on **Cloudflare** with a two-branch workflow:
 
-- **`main` (Production — [nrki.in](https://nrki.in)):** Live public site running the v2 `nrki-broadsheet-library.css` token/UI system, **Magazine Issue 01**, generic Home overview, About colophon, and Web/PDF resumes (`Raj_CV_General.pdf` & `Raj_CV_Frontend.pdf`), while `Projects`, `Works`, and `Media` remain Under Construction.
+- **`main` (Production — [nrki.in](https://nrki.in)):** Live public site running the v2 `nrki-broadsheet-library.css` token/UI system, **Magazine Issue 01**, generic Home overview, About colophon, and Web/PDF resumes (`Raj_CV_General.pdf`, `Raj_CV_Frontend.pdf`, and `Raj_CV_PGT_Computer_Science.pdf`), while `Projects`, `Works`, and `Media` remain Under Construction.
 - **`dev` (Development / Staging):** Active development branch housing upcoming features and sample/populated content shelves (`Projects`, `Works`, `Media`) before promotion to `main`.
 
 ---
